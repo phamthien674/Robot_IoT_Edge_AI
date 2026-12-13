@@ -1,0 +1,17 @@
+{
+  "windows": 668,
+  "python_vs_recorded_feature_max_error": [
+    0.0,
+    0.0,
+    0.0
+  ],
+  "cpp_vs_python_feature_max_error": [
+    1.9808341011895436e-07,
+    1.2499999986204102e-06,
+    0.0
+  ],
+  "prediction_matches": 668,
+  "label_agreement": 1.0,
+  "max_confidence_error": 0.0,
+  "note": "PC C++ verification on recovered V5.4 windows; not independent classification accuracy or ESP32 benchmark"
+}

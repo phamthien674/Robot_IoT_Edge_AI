@@ -1,0 +1,12 @@
+{
+  "hybrid": 200,
+  "edge_only": 200,
+  "legacy": 200,
+  "duplicate": 400,
+  "bad_token": 403,
+  "/": 200,
+  "/api/state": 200,
+  "/download.csv": 200,
+  "/download.jsonl": 200,
+  "/alerts.csv": 200
+}

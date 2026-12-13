@@ -1,0 +1,45 @@
+{
+  "version": "v5_real_scenario",
+  "status": "DEMO_ONLY",
+  "validation_status": "NOT_INDEPENDENTLY_VALIDATED",
+  "warning": "Real measurements with operator-reviewed scenario labels; external excitation is not confirmed mechanical fault. Session-held-out internal evaluation, not independent motor/fault validation. Screening may bias estimates.",
+  "features": [
+    "rms",
+    "peak",
+    "dominant_hz"
+  ],
+  "labels": [
+    "IDLE",
+    "NORMAL",
+    "ABNORMAL"
+  ],
+  "class_sources": {
+    "IDLE": "real_operator_reviewed",
+    "NORMAL": "real_operator_reviewed",
+    "ABNORMAL": "real_operator_reviewed"
+  },
+  "counts": {
+    "IDLE": 801,
+    "NORMAL": 735,
+    "ABNORMAL": 548
+  },
+  "sklearn_version": "1.8.0",
+  "numpy_version": "2.4.6",
+  "python_version": "3.11.9",
+  "input_sha256": {
+    "IDLE/IDLE_01.jsonl": "0de30019c269f887b754e8255d57df645390ef995d71a3075cdeb009dfd00827",
+    "IDLE/IDLE_03.jsonl": "e5d741471c12756a2d1b5b4ddf1428a296bf64b4f298176b82315be4306835e5",
+    "IDLE/IDLE_04.jsonl": "1d6239ef2aa4acce10e7dce4808f1c1110a9c451ef464c613c5861dbf93030ad",
+    "IDLE/IDLE_05.jsonl": "9fcc57f6af0de5a33e5781d74c87eb7cf631414cfa1f3a6dc6a1df7744aad79e",
+    "IDLE/IDLE_051.jsonl": "cf2ff91e06c3827f62b2aa6424d3153d015fc6cf90230f843dc8902fc62b3348",
+    "NORMAL/normal1.jsonl": "c74a79129d66debc54d3f4c3786bf4fa746cb052db0c85adfc31ecda7c39c64f",
+    "NORMAL/normal2.jsonl": "227b34d118aeaf6ef1ef94b73c7e60ad0155eaed65af1c31d471f5e7372701ad",
+    "NORMAL/normal3.jsonl": "22b6a31d8242b8dfe4dc0dcf6dfe54411362789270cba50be595f669a49d649f",
+    "NORMAL/normal4.jsonl": "1b0f238d9af458be2599c9a1f9256083271b16ac6eb66f4e4584e67bfedbca44",
+    "NORMAL/normal5.jsonl": "db9f9ab785177db405fa3c90e00db09d8d3510e79677b72d21ce897b8e5a53e8",
+    "ABNORMAL/abnormal(2).jsonl": "64c1215f08ca9044219fdcd35f7fed7e9b4a3da6a25f13b4c3e448831071579d",
+    "ABNORMAL/abnormal(3).jsonl": "52cd886ba0597f64b4c3b73710cfae272fc88962c229591e4966ecf3d0df550b",
+    "ABNORMAL/abnormal(4).jsonl": "895af6cd3054e5a90c78270813a169bb04eaa295b821df556e3a39b086eb20fe",
+    "ABNORMAL/abnormal(5).jsonl": "e25d804ef4cef4a2cc7cc9287887285db4a5cf9f7becd04c34aa69e586cc1242"
+  }
+}
